@@ -1,0 +1,28 @@
+{
+  "packs": {
+    "wool": {
+      "name": "Colorblind Wool Symbols",
+      "path": "packs/wool"
+    },
+    "concrete": {
+      "name": "Colorblind Concrete Symbols",
+      "path": "packs/concrete"
+    }
+  },
+  "releases": {
+    "wool": {
+      "name": "Colorblind Wool",
+      "packs": ["wool"]
+    },
+    "concrete": {
+      "name": "Colorblind Concrete",
+      "packs": ["concrete"]
+    },
+    "all": {
+      "name": "Colorblind Wool + Concrete",
+      "packs": ["wool", "concrete"],
+      "description": "\u00a7eAdd-on: \u00a7fColorblind Wool + Concrete Symbols \u00a77[MC 26.3]",
+      "icon": "packs/wool/pack.png"
+    }
+  }
+}

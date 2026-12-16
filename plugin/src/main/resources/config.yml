@@ -1,0 +1,43 @@
+github:
+  # Depot GitHub dont la derniere release contient les packs versionnes.
+  repository: "Zaneriis/colorblind-pack"
+  # Jeton optionnel pour eviter les limites de l'API GitHub.
+  token: ""
+  api-url: "https://api.github.com"
+
+# Surcharges optionnelles : si url est renseignee, le plugin l'utilise au lieu
+# de chercher l'asset dans la derniere release GitHub.
+packs:
+  wool:
+    url: ""
+    sha1: ""
+  concrete:
+    url: ""
+    sha1: ""
+  all:
+    url: ""
+    sha1: ""
+
+resource-pack:
+  # true = le client applique le pack sans demander de confirmation.
+  force: true
+  # Message affiche par le client (vide = pas de message).
+  prompt: ""
+
+persist-on-rejoin: true
+preload-packs: true
+
+messages:
+  no-permission: "<red>Vous n'avez pas la permission.</red>"
+  usage: "<yellow>Utilisation : /cbpack <joueur> <wool|concrete|all|clear></yellow>"
+  invalid-pack: "<red>Pack invalide. Utilisez : wool, concrete, all ou clear.</red>"
+  player-not-found: "<red>Joueur introuvable.</red>"
+  loading: "<yellow>Recuperation du pack %pack% pour %player%...</yellow>"
+  applied: "<green>Pack %pack% applique a %player%.</green>"
+  applied-target: "<green>Le pack %pack% vous a ete applique en surcouche.</green>"
+  cleared: "<green>Packs Colorblind retires de %player%.</green>"
+  cleared-target: "<green>Les packs Colorblind vous ont ete retires.</green>"
+  offline-saved: "<yellow>%player% n'est pas connecte : le pack %pack% sera applique a sa prochaine connexion.</yellow>"
+  offline-cleared: "<yellow>Selection du pack de %player% supprimee.</yellow>"
+  reloaded: "<green>Configuration rechargee.</green>"
+  error: "<red>Impossible de recuperer le pack : %error%</red>"

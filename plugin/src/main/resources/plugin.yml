@@ -1,0 +1,21 @@
+name: ColorblindPack
+main: com.zaneriis.colorblindpack.ColorblindPackPlugin
+version: ${project.version}
+api-version: '26.3'
+authors: [Zaneriis]
+description: Applique les packs de textures Colorblind en surcouche aux joueurs.
+
+commands:
+  colorblindpack:
+    aliases: [cbpack]
+    description: Applique un pack Colorblind a un joueur.
+    usage: /cbpack <joueur> <wool|concrete|all|clear>
+    permission: colorblindpack.use
+
+permissions:
+  colorblindpack.use:
+    description: Autorise l'application des packs Colorblind.
+    default: op
+  colorblindpack.reload:
+    description: Autorise le rechargement de la configuration.
+    default: op
