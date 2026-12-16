@@ -24,7 +24,7 @@ jobs:
           java-version: "25"
 
       - name: Build packs
-        run: python scripts/build.py --version ci
+        run: python scripts/build.py --version "$(cat VERSION)"
 
       - name: Build plugin
         run: |
